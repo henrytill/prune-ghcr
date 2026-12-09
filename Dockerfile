@@ -16,7 +16,7 @@
 # these tags on security updates, so the tag alone names different bytes on
 # different days - which reproduces as a failed rebuild weeks later rather than
 # as anything CI can see, since both of its builds resolve the tag seconds apart.
-FROM --platform=$BUILDPLATFORM golang:1.26.10-trixie@sha256:fd9a91f0ece5664556f4851d06dce5e5b505a71166dffd385a03ba9d200b6983 AS build
+FROM --platform=$BUILDPLATFORM golang:1.26.11-trixie@sha256:9d04cecbc3a5e9781700b86e19d52cb120f13a4bd201f5efb35de29e4c25ba1d AS build
 
 WORKDIR /src
 
